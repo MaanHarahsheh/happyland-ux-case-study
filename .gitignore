@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/previews/
+!/docs/previews/wireframe-home.png
+!/docs/previews/interface-home-placeholders.png
