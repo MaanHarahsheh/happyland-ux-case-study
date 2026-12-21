@@ -9,6 +9,13 @@ This two-phase UX case study follows a shopping concept from early wireframes to
 
 The banner and two product photographs are represented by neutral placeholders in this preview.
 
+## Project documents
+
+- [Six-screen wireframe design](docs/design/happyland-wireframes.pdf)
+- [55-page interface design](docs/design/happyland-interface.pdf)
+
+These static editions preserve the screen layouts. The interface uses neutral imagery and example profile details. Prototype navigation belongs to the editable Figma design.
+
 ## Design progression
 
 | Phase | Design question | Artifact |
