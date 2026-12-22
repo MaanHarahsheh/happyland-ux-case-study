@@ -4,17 +4,18 @@ This two-phase UX case study follows a shopping concept from early wireframes to
 
 ![Original phase-one home wireframe with a search bar and category tiles](docs/previews/wireframe-home.png)
 
-![Phase-two HappyLand home design with the original layout and neutral placeholders for three photographs](docs/previews/interface-home-placeholders.png)
+![Phase-two HappyLand home design with licensed category icons and product photographs](docs/previews/interface-home.png)
 
 
-The banner and two product photographs are represented by neutral placeholders in this preview.
+The original design wordmark and navigation are preserved. The product photographs illustrate the catalogue categories. [Image credits](ASSETS.md)
 
 ## Project documents
 
+- [Complete case study in design order, 61 pages](docs/design/happyland-complete-project.pdf)
 - [Six-screen wireframe design](docs/design/happyland-wireframes.pdf)
 - [55-page interface design](docs/design/happyland-interface.pdf)
 
-These static editions preserve the screen layouts. The interface uses neutral imagery and example profile details. Prototype navigation belongs to the editable Figma design.
+These static editions preserve the screen layouts. The interface uses licensed photographs and example profile details. Prototype navigation belongs to the editable Figma design.
 
 ## Design progression
 
