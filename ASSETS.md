@@ -8,7 +8,7 @@ The catalogue uses illustrative photographs. Product names and prices are part o
 - **Interface pages 3.** [Handmade-toy-shop-homansbyen-oslo.jpg](https://commons.wikimedia.org/wiki/File:Handmade-toy-shop-homansbyen-oslo.jpg) by Algkalv ( talk ). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 - **Interface pages 3, 9, 42.** [Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg](https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg) by Smithsonian Museum of Natural History. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).
 - **Interface pages 5, 11, 26.** [12 MP digital camera - red.jpg](https://commons.wikimedia.org/wiki/File:12_MP_digital_camera_-_red.jpg) by Packer1028. [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en).
-- **Interface pages 5, 11, 49.** [technology_toys_Bosch_electric_chainsaw_for_kids_003](https://www.flickr.com/photos/96541566%40N06/54442812787/) by Jan Helebrant. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- **Interface pages 5, 11, 49.** [Plastic wrench from tool bench set (22604188601).jpg](https://commons.wikimedia.org/wiki/File:Plastic_wrench_from_tool_bench_set_%2822604188601%29.jpg) by terri_bateman. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
 - **Interface pages 7, 15.** [Cloth diaper.jpg](https://commons.wikimedia.org/wiki/File:Cloth_diaper.jpg) by Ossi Mauno. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - **Interface pages 7, 35.** [Erfrischungstuch.jpg](https://commons.wikimedia.org/wiki/File:Erfrischungstuch.jpg) by joho345. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 - **Interface pages 7, 37.** [Child car seat.JPG](https://commons.wikimedia.org/wiki/File:Child_car_seat.JPG) by Cschirp. [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5).
@@ -62,3 +62,5 @@ The seven category icons and the profile avatar are recolored [Lucide 0.468.0 ic
 | Clothing | [shirt](https://github.com/lucide-icons/lucide/blob/0.468.0/icons/shirt.svg) |
 | Toys | [toy-brick](https://github.com/lucide-icons/lucide/blob/0.468.0/icons/toy-brick.svg) |
 | Profile avatar | [user-round](https://github.com/lucide-icons/lucide/blob/0.468.0/icons/user-round.svg) |
+
+The revised toy-wrench labels use the original Raleway and DM Sans font families. [Font license notices](docs/licenses/design-fonts.txt).
