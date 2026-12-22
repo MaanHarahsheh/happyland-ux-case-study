@@ -2,9 +2,17 @@
 
 This two-phase UX case study follows a shopping concept from early wireframes to a category-led interface. The design uses popular items and product imagery to help a visitor move from browsing to product selection.
 
+## Interactive Prototype
+
+Explore HappyLand's interactive shopping experience, browse products, navigate categories and try the shopping cart directly in your browser.
+
+[![Try Interactive Prototype](https://img.shields.io/badge/Try%20Interactive%20Prototype-8B5CF6?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/proto/j9jGuZQT9RBaiAJZSGFZif/HappyLand-Portfolio-FINAL?t=m2qqdy7YpdLRqQyN-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=2-6&starting-point-node-id=2%3A6&show-proto-sidebar=1)
+
+*No installation or download required.*
+
 ![Original phase-one home wireframe with a search bar and category tiles](docs/previews/wireframe-home.png)
 
-![Phase-two HappyLand home design with licensed category icons and product photographs](docs/previews/interface-home.png)
+[![Phase-two HappyLand home design with licensed category icons and product photographs](docs/previews/interface-home.png)](https://www.figma.com/proto/j9jGuZQT9RBaiAJZSGFZif/HappyLand-Portfolio-FINAL?t=m2qqdy7YpdLRqQyN-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=2-6&starting-point-node-id=2%3A6&show-proto-sidebar=1)
 
 
 The original design wordmark and navigation are preserved. The product photographs illustrate the catalogue categories. [Image credits](ASSETS.md)
