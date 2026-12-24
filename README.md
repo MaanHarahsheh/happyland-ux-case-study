@@ -19,9 +19,9 @@ The original design wordmark and navigation are preserved. The product photograp
 
 ## Project documents
 
-- [Complete case study in design order, 61 pages](docs/design/happyland-complete-project.pdf)
+- [Complete case study in design order, 61 pages](docs/design/happyland-complete-project.pdf) Â· [Download PDF](https://github.com/MaanHarahsheh/happyland-ux-case-study/raw/refs/heads/main/docs/design/happyland-complete-project.pdf)
 - [Six-screen wireframe design](docs/design/happyland-wireframes.pdf)
-- [55-page interface design](docs/design/happyland-interface.pdf)
+- [55-page interface design](docs/design/happyland-interface.pdf) Â· [Download PDF](https://github.com/MaanHarahsheh/happyland-ux-case-study/raw/refs/heads/main/docs/design/happyland-interface.pdf)
 
 These static editions preserve the screen layouts. The interface uses licensed photographs and example profile details. Prototype navigation belongs to the editable Figma design.
 
